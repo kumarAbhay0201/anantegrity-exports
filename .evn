@@ -1,0 +1,6 @@
+DATABASE_URL="postgresql://neondb_owner:npg_pPrjRz4GDy8u@ep-winter-mountain-a1ftduwd-pooler.ap-southeast-1.aws.neon.tech/neondb?sslmode=require&channel_binding=require"
+
+ADMIN_EMAIL="admin@anantegirtyexports.com"
+ADMIN_PASSWORD="jhrApr69@rnc"
+
+NEXT_PUBLIC_BASE_URL="http://localhost:3000"
